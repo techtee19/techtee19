@@ -17,35 +17,23 @@ Welcome to my corner of GitHub, where creativity meets code! I’m a front-end e
 
 ## 🌟 Highlights
 
-- 🎓 **Education**: Third‑year Computer Science student at Federal University of Agriculture Abeokuta.
-- 💼 **Internships**: Gaining hands‑on experience at **Edutams** as a Fullstack Development Intern.
-- 🎨 **Skills**: Frontend Development Expertise with React.js, Next.js and Typescript & Exploring Express.js for Backend Development.
+- 🎓 **Education**: Computer Science Graduate from Federal University of Agriculture Abeokuta.
+- 🎨 **Skills**: Software Engineering, Frontend Development Expertise with React.js, Next.js and Typescript & Exploring Express.js for Backend Development.
 - 🤝 **Collaboration**: Teamwork at NACOS to build a new application for the newly created colledge of computing at FUNAAB.
 
 ## 🛠️ Who am I?
 
 ```js
 const Tega = {
-  role: "Frontend Developer",
+  role: "Software Emgineer",
   techStack: [
     "HTML5", "CSS3", "JavaScript", "React", "Next.js", "TypeScript", "TailwindCSS",
     "Node.js", "Express"
   ],
   currentFocus: "Crafting Real-world solutions for everyday problems, Advanced JS, Backend fundamentals (Laravel & Express)",
-  futureGoals: ["Fullstack Web and Mobile Developer", "Cloud & DevOps mastery"]
+  futureGoals: ["Mobile Developer", "Cloud & DevOps mastery", "Cyber-security"]
 };
 ```
-## 🔭 I’m currently:
-- Collaborating with other Developers to build websites at FUNAAB
-- Learning as a Fullstack Development intern at Edutams
-- Studying Software Engineering (3rd year) at Federa University of Agriculture Abeokuta
-- Researching and Brainstorming with other students at MTU STEM community to develop solutions to problems in our immediate community.
-
-## 🌱 I’m currently learning:
-- Advanced JavaScript concepts and frameworks.
-- Express.js, Laravel, Vue.js, TypeScript
-- Backend development to become a full-stack developer.
-- Exploring new front-end technologies to enhance my design and development skills.
 
 ## 👯 I’m looking to collaborate on:
 - Open-source projects that align with my skills and interests.
@@ -53,7 +41,7 @@ const Tega = {
 - Freelance peojects
 
 ## 💬 Ask me about:
-- Front-end development, especially using React, JavaScript or Typescript.
+- Software Engineering, Front-end development, especially using React, JavaScript or Typescript.
 - My experiences and projects, such as my portfolio website and various web apps.
 - Anything tech-related—I’m always up for a good discussion!
 
@@ -61,9 +49,6 @@ const Tega = {
 
 - 🎚️ **Music**  
   Love playing the piano in my free time.
-
-- 🏎️ **Car Racing Games**  
-  Hitting the virtual track for high‑speed laps and drifting challenges.
 
 - 🏀 **Playing Basketball**  
   Hooping with the homies — best kind of therapy..
