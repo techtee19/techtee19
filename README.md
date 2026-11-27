@@ -1,6 +1,9 @@
-# 👋 Hi there, I'm Tega! 
-Welcome to my corner of GitHub, where creativity meets code! I’m a Software-Engineer on a mission to build beautiful, interactive  systems and softwares that are maintanable and can scale significantly 😊.
+<img width="935" height="297" alt="image" src="https://github.com/user-attachments/assets/924526ea-d759-4408-84fe-d78953954aba" />
+# # 👋 Hi there, I'm Tega!
 
+I'm a Software Engineer with a strong focus on full-stack development, backend engineering, and system architecture. I'm passionate about building software that goes beyond functionality — systems engineered for scalability, security, performance, reliability, and maintainability.
+
+I believe great software is not just about writing code, but about making thoughtful engineering decisions, solving meaningful problems, and building systems that stand the test of time🚀.
 
   <img align="center" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2szcTZ1MjV1cmN1bHpqcnRnaXNidnV5cGhrd3Zrejlsd2Rwc3dkaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MYI6NK4JOGpOzOriEg/giphy.gif"/>
 
@@ -18,7 +21,7 @@ Welcome to my corner of GitHub, where creativity meets code! I’m a Software-En
 ## 🌟 Highlights
 
 - 🎓 **Education**: Computer Science Graduate from Federal University of Agriculture Abeokuta.
-- 🎨 **Skills**: Software Engineering, Frontend Development Expertise with React.js, Next.js and Typescript & Exploring Express.js for Backend Development.
+- 🎨 **Skills:** Software Engineering with a strong focus on Full-Stack Development, Backend Engineering, and System Architecture. Experienced in building responsive frontend applications, designing secure RESTful APIs, implementing distributed systems, managing relational databases, and developing scalable software solutions using modern technologies and engineering best practices.
 - 🤝 **Collaboration**: Teamwork at NACOS to build a new application for the newly created colledge of computing at FUNAAB.
 
 ## 🛠️ Who am I?
