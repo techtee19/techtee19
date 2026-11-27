@@ -1,6 +1,4 @@
 # # 👋 Hi there, I'm Tega!
-<img width="935" height="297" alt="image" src="https://github.com/user-attachments/assets/924526ea-d759-4408-84fe-d78953954aba" />
-
 I'm a Software Engineer with a strong focus on full-stack development, backend engineering, and system architecture. I'm passionate about building software that goes beyond functionality — systems engineered for scalability, security, performance, reliability, and maintainability.
 
 I believe great software is not just about writing code, but about making thoughtful engineering decisions, solving meaningful problems, and building systems that stand the test of time🚀.
